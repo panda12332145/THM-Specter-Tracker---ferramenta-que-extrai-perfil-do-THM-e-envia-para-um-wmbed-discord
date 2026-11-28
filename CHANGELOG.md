@@ -1,5 +1,10 @@
 # Changelog
 
+## [2026-11-28]
+
+- feat: versão 2.0 completa — coleta API v2 + Playwright, auto-install, testes e README padrão
+
+
 ## [2026-11-02]
 
 - fix: substitui seletores legados quebrados (`StyledStatisticBox`, `?tab=completed-rooms`, `?tab=badges`) por pipeline resiliente em 3 camadas (API Pública v2 HTTP → API v2 via Chromium Playwright → DOM Next.js atualizado)
