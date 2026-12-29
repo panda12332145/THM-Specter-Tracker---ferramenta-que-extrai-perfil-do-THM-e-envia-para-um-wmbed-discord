@@ -1,5 +1,11 @@
 # Changelog
 
+## [2026-12-29]
+
+- docs: changelog do dia (28/11)
+- feat: versão 2.0 completa — coleta API v2 + Playwright, auto-install, testes e README padrão
+
+
 ## [2026-11-28]
 
 - feat: versão 2.0 completa — coleta API v2 + Playwright, auto-install, testes e README padrão
